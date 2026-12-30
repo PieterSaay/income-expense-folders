@@ -4,13 +4,14 @@ Prototype for sorting bank transactions into folders by drag and drop, with a mo
 
 ## Stack
 - React 19, TypeScript, Vite, oxlint
-- Folder assignments are saved in `localStorage`. There is no backend.
+- Folders, budgets and folder assignments are saved in `localStorage`. There is no backend.
+- Tests: Vitest and Testing Library
 
 ## Commands
 - `npm install`: once per clone
 - `npm run dev`, `npm run build` (includes the type check), `npm run preview`
 - `npm run lint`
-- There are no automated tests yet.
+- `npm test`
 
 ## Rules
 - A transaction can be in zero, one or several folders (`Record<transactionId, folderId[]>`). Don't assume one.
@@ -19,6 +20,7 @@ Prototype for sorting bank transactions into folders by drag and drop, with a mo
 - Never commit real bank data.
 
 ## Gotchas
+- Sample transaction ids (`txn-1`, `txn-2`) are counted from the oldest month shown. In a new month they point to other transactions, so saved assignments move with them. Real data needs ids that never change.
 - There is no `main` branch. The default is `claude/transaction-folder-organization-ttno2e`.
 
 ## Current focus

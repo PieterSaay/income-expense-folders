@@ -14,6 +14,8 @@ npm run dev
 Open the printed local URL. A ~3-month synthetic transaction ledger loads
 automatically (deterministic, seeded — same data every run).
 
+Run the tests with `npm test`.
+
 ## What's here
 
 - **`src/data/generateTransactions.ts`** — deterministic synthetic ledger
@@ -23,6 +25,8 @@ automatically (deterministic, seeded — same data every run).
   model.
 - **`src/hooks/useFolderAssignments.ts`** — the annotation layer: which
   transaction ids belong to which folder ids, persisted to `localStorage`.
+- **`src/hooks/useFolders.ts`** — the folders and their budgets, persisted to
+  `localStorage`.
 - **`src/components/`** — `Sidebar` (folder list + drop targets + budgets),
   `TransactionList` / `TransactionRow` (the draggable ledger), `FolderChip`.
 

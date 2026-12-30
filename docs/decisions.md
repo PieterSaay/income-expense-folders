@@ -1,6 +1,13 @@
 # Decisions
 
-Recorded on 2026-12-30 from the README, code and git history.
+## 2026-12-30: Save folders and budgets in the browser
+**Decision:** Folders and budgets are kept in `localStorage`, next to the folder assignments. Damaged data is replaced by the starting folders.
+
+**Why:** They were lost on every refresh, while the assignments that point to them were kept.
+
+**Trade-off:** The data stays in one browser on one device.
+
+The entries below were recorded on 2026-12-30 from the README, code and git history.
 
 ## Folders work like labels
 **Decision:** A transaction can belong to several folders.
