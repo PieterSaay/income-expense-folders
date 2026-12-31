@@ -21,7 +21,6 @@ Prototype for sorting bank transactions into folders by drag and drop, with a mo
 
 ## Gotchas
 - Sample transaction ids (`txn-1`, `txn-2`) are counted from the oldest month shown. In a new month they point to other transactions, so saved assignments move with them. Real data needs ids that never change.
-- There is no `main` branch. The default is `claude/transaction-folder-organization-ttno2e`.
 
 ## Current focus
 Not set. The README suggests rules that file transactions automatically as the next step.
